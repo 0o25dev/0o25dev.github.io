@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projet 04 — 0o25</title>
+<meta name="description" content="Même volume, même vitesse, sous-titres calés au mot.">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+</head>
+<body>
+<div class="page">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header>
+<h1 class="marque"><img class="logo" src="../logo.svg" alt="0o25"></h1>
+<p class="devise">Projet 04 — Actualités en podcast, deux voix fabriquées en local</p><p class="intro">Même volume, même vitesse, sous-titres calés au mot.</p>
+</header>
+<main id="contenu">
+<p><a class="retour" href="../index.html">← Tous les projets</a></p><p><code>&gt; task</code> : écouter l'actualité comme un podcast, sans envoyer de texte à un service de voix.</p>
+<figure class="video episode"><video controls preload="none" poster="../img/m03-episode.png" src="../img/m03-extrait.mp3" playsinline aria-label="Débrief tech et IA"><track kind="subtitles" srclang="fr" label="Français" default src="../img/m03-extrait.vtt"></video><figcaption>Débrief tech et IA</figcaption></figure>
+<h2>Le problème</h2>
+<p>Premier essai : une voix plus rapide que l'autre, des écarts de volume, des sous-titres faux une fois sur deux. Un caractère inhabituel suffisait à tout bloquer.</p>
+<h2>La réponse</h2>
+<ul><li><strong>Voix locale, phrase par phrase</strong>, avec un modèle de secours.</li><li><strong>Mesure systématique</strong> : volume et vitesse vérifiés à chaque phrase. Hors tolérance, elle est refaite.</li><li><strong>Sous-titres au mot</strong> : trois méthodes comparées, la plus simple était la plus juste.</li></ul>
+<figure class="image"><a class="agrandir" href="#z-m03-carte-gif" title="Agrandir"><img src="../img/m03-carte.gif" alt="Sous-titres"></a><a class="zoom" id="z-m03-carte-gif" href="#_" title="Fermer"><img src="../img/m03-carte.gif" alt="Sous-titres" loading="lazy"></a><figcaption>Sous-titres</figcaption></figure>
+<figure class="image"><a class="agrandir" href="#z-m03-niveaux-png" title="Agrandir"><img src="../img/m03-niveaux.png" alt="Volume et vitesse"></a><a class="zoom" id="z-m03-niveaux-png" href="#_" title="Fermer"><img src="../img/m03-niveaux.png" alt="Volume et vitesse" loading="lazy"></a><figcaption>Volume et vitesse</figcaption></figure>
+<ul class="chiffres">
+<li class="chiffre"><b>0,5 dB</b><span>d'écart de volume entre 50 phrases consécutives</span></li>
+<li class="chiffre"><b>9 %</b><span>d'écart de vitesse au plus, phrases de 20 lettres et plus</span></li>
+<li class="chiffre"><b>202 ms</b><span>d'écart moyen sur la fin des mots</span></li>
+<li class="chiffre"><b>0</b><span>service en ligne pour fabriquer la voix</span></li>
+</ul>
+</main>
+</div>
+</body>
+</html>
