@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projet 03 — 0o25</title>
+<meta name="description" content="Un clic désigne l&#x27;élément. L&#x27;assistant vérifie son travail et retient les règles validées.">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+</head>
+<body>
+<div class="page">
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header>
+<h1 class="marque"><img class="logo" src="../logo.svg" alt="0o25"></h1>
+<p class="devise">Projet 03 — Design memory, montrer au lieu de décrire</p><p class="intro">Un clic désigne l'élément. L'assistant vérifie son travail et retient les règles validées.</p>
+</header>
+<main id="contenu">
+<p><a class="retour" href="../index.html">← Tous les projets</a></p><p><code>&gt; task</code> : désigner l'élément à corriger, au lieu de le décrire.</p>
+<h2>Le problème</h2>
+<p>« Le bouton bleu, en haut, à droite de la carte. » L'assistant visait souvent le mauvais élément, et oubliait d'une session à l'autre ce qui avait été refusé.</p>
+<h2>La réponse</h2>
+<ul><li><strong>Pointer</strong> : une pastille numérotée se pose sur l'élément cliqué, avec sa fiche : styles, contraste, fichier source probable.</li><li><strong>Vérifier</strong> : captures avant et après, comparées au pixel, sur deux largeurs et deux thèmes. Ce qui n'est pas mesuré est signalé.</li><li><strong>Retenir</strong> : une retouche validée devient une règle, appliquée ensuite toute seule.</li><li><strong>Local</strong> : le serveur n'écoute que sur la machine et exige un jeton.</li></ul>
+<figure class="video"><video src="../img/m02-demo.mp4" controls preload="metadata" playsinline aria-label="Démo"></video><figcaption>Démo</figcaption></figure>
+<div class="paire">
+<figure><a class="agrandir" href="#z-m02-pointer-png" title="Agrandir"><img src="../img/m02-pointer.png" alt="Pointer"></a><a class="zoom" id="z-m02-pointer-png" href="#_" title="Fermer"><img src="../img/m02-pointer.png" alt="Pointer" loading="lazy"></a><figcaption>Pointer</figcaption></figure>
+<figure><a class="agrandir" href="#z-m02-fiche-png" title="Agrandir"><img src="../img/m02-fiche.png" alt="Fiche"></a><a class="zoom" id="z-m02-fiche-png" href="#_" title="Fermer"><img src="../img/m02-fiche.png" alt="Fiche" loading="lazy"></a><figcaption>Fiche</figcaption></figure>
+</div>
+<div class="paire">
+<figure><a class="agrandir" href="#z-m02-memoire-png" title="Agrandir"><img src="../img/m02-memoire.png" alt="Mémoire"></a><a class="zoom" id="z-m02-memoire-png" href="#_" title="Fermer"><img src="../img/m02-memoire.png" alt="Mémoire" loading="lazy"></a><figcaption>Mémoire</figcaption></figure>
+<figure><a class="agrandir" href="#z-m02-avant-apres-png" title="Agrandir"><img src="../img/m02-avant-apres.png" alt="Avant / après"></a><a class="zoom" id="z-m02-avant-apres-png" href="#_" title="Fermer"><img src="../img/m02-avant-apres.png" alt="Avant / après" loading="lazy"></a><figcaption>Avant / après</figcaption></figure>
+</div>
+<ul class="chiffres">
+<li class="chiffre"><b>1 clic</b><span>pour désigner un élément</span></li>
+<li class="chiffre"><b>4</b><span>rendus contrôlés à chaque fois (2 largeurs × 2 thèmes)</span></li>
+<li class="chiffre"><b>31</b><span>tests automatiques, dont 42 étapes dans un vrai navigateur</span></li>
+<li class="chiffre"><b>11</b><span>outils pour piloter le navigateur</span></li>
+</ul>
+</main>
+</div>
+</body>
+</html>
